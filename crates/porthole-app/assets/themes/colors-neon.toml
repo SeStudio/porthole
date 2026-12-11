@@ -1,0 +1,17 @@
+name = "Neon"
+
+[colors]
+background = "#000000"
+text = "#E9EDEF"
+primary = "#00788B"
+success = "#69DBB1"
+warning = "#EEBE72"
+danger = "#FF8177"
+panel = "#050506"
+muted = "#A9AFBA"
+name = "#AD81FF"
+support = "#AB93E3"
+support_strong = "#EF84BC"
+icon = "#CCD2DB"
+danger_surface = "#352020"
+warning_surface = "#332D20"

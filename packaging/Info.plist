@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMicrophoneUsageDescription</key><string>Use your microphone when you join voice chat.</string>
+    <key>CFBundleName</key><string>Porthole</string>
+    <key>CFBundleDisplayName</key><string>Porthole</string>
+    <key>CFBundleExecutable</key><string>porthole</string>
+    <key>CFBundleIdentifier</key><string>org.sestudio.porthole</string>
+    <key>CFBundleIconFile</key><string>porthole</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleShortVersionString</key><string>@VERSION@</string>
+    <key>CFBundleVersion</key><string>@VERSION@</string>
+    <key>LSMinimumSystemVersion</key><string>11.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>

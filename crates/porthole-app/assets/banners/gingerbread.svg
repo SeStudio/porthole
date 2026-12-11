@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="bake" x2=".3" y2="1"><stop stop-color="#ecb17c"/><stop offset=".62" stop-color="#c77d4e"/><stop offset="1" stop-color="#9f5537"/></linearGradient>
+    <g id="cookie">
+      <path d="M-11-17 C-16-15-23-20-27-14 C-31-7-24-2-13-2 L-12 9 -20 25 C-24 34-12 39-7 31 L0 20 7 31 C13 39 24 33 20 25 L12 9 13-2 C24-2 31-7 27-14 C23-20 16-15 11-17 Q0-23-11-17Z" fill="url(#bake)" stroke="#825135" stroke-width="2"/>
+      <circle cy="-29" r="15.5" fill="url(#bake)" stroke="#825135" stroke-width="2"/>
+      <g fill="#493225"><circle cx="-5.2" cy="-31" r="1.8"/><circle cx="5.2" cy="-31" r="1.8"/></g>
+      <path d="M-5-25q5 5 10-1m-29 15 4 2m37-2 4-2m-39 40 6 3m22-3-5 3" fill="none" stroke="#fff6d9" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="m0-13-6-3v7l6-2 6 2v-7z" fill="#c22432"/>
+      <g fill="#fff6d9"><circle cy="-4" r="2.1"/><circle cy="4" r="2.1"/></g>
+    </g>
+  </defs>
+  <rect width="1200" height="240" fill="#331612"/>
+  <use xlink:href="#cookie" transform="translate(44.0 125.0) rotate(-11.0) scale(0.83)"/>
+  <ellipse cx="93" cy="136" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="108" cy="130" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="116" cy="141" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(186.0 117.0) rotate(8.0) scale(0.91)"/>
+  <ellipse cx="235" cy="128" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="250" cy="122" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="258" cy="133" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(355.0 129.0) rotate(-9.0) scale(1.14)"/>
+  <ellipse cx="404" cy="140" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="419" cy="134" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="427" cy="145" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(516.0 127.0) rotate(13.0) scale(0.94)"/>
+  <ellipse cx="565" cy="138" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="580" cy="132" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="588" cy="143" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(681.0 117.0) rotate(-5.0) scale(1.06)"/>
+  <ellipse cx="730" cy="128" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="745" cy="122" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="753" cy="133" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(848.0 125.0) rotate(12.0) scale(0.88)"/>
+  <ellipse cx="897" cy="136" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="912" cy="130" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="920" cy="141" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(1007.0 121.0) rotate(-12.0) scale(1.10)"/>
+  <ellipse cx="1056" cy="132" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="1071" cy="126" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="1079" cy="137" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <use xlink:href="#cookie" transform="translate(1170.0 123.0) rotate(8.0) scale(0.91)"/>
+  <ellipse cx="1219" cy="134" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="1234" cy="128" rx="2.4" ry="1.6" fill="#bd8051"/>
+  <ellipse cx="1242" cy="139" rx="2.4" ry="1.6" fill="#bd8051"/>
+
+</svg>

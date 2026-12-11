@@ -1,0 +1,20 @@
+[package]
+name = "porthole-steam"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+steam-edition = []
+
+[dependencies]
+steamworks = "0.13"
+# Keep the bindings and runtime on the same SDK version.
+steamworks-sys = "0.13"
+porthole-core = { path = "../porthole-core" }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true, features = ["sync"] }
+# For RelayMode, persisted in the app's config.toml.
+serde = { version = "1", features = ["derive"] }

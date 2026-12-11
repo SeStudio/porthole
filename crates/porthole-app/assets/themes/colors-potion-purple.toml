@@ -1,0 +1,21 @@
+# Potion Purple: violet panels and buttons over a near-black purple, potion-green names.
+name = "Potion Purple"
+
+[colors]
+background = "#120F16"
+text = "#EEE8F3"
+primary = "#8E5BD6"
+success = "#6CC24A"
+warning = "#E8A33D"
+danger = "#E0564F"
+panel = "#221A2B"
+muted = "#ABA1B6"
+name = "#9BE07A"
+support = "#E76388"
+support_strong = "#EE7CA1"
+icon = "#DDD3E8"
+overlay = "#FFFFFF"
+scrim = "#000000"
+danger_surface = "#6E2A35"
+warning_surface = "#4E3B16"
+banner = "#9A4DE6D9"

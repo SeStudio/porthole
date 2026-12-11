@@ -1,0 +1,9 @@
+[package]
+name = "porthole-sidecar"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Frames on the local socket between Porthole and an addon's native helper"
+
+[dependencies]

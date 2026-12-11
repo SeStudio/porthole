@@ -1,0 +1,11 @@
+# Halloween: haunt. A background only: one big sheet ghost in a cold night, pinned to the chat
+# panel. Its colours come from the scheme the player wears (theme::SCHEMES).
+name = "Haunt"
+
+[background]
+image = "halloween-haunt.svg"
+dim = "#0B0E121A"
+panel_blur = 4
+
+[panels]
+opacity = 0.4

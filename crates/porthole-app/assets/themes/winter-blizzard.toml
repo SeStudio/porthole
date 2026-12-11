@@ -1,0 +1,8 @@
+name = "Blizzard"
+
+[background]
+image = "winter-blizzard.svg"
+panel_blur = 0
+
+[panels]
+opacity = 0.60

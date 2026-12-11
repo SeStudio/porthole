@@ -1,0 +1,61 @@
+[package]
+name = "porthole-report"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+# Standalone crash reporter shipped beside porthole. Deliberately a separate binary
+# with a DIFFERENT process name (so a per-process VPN/proxy rule for porthole.exe does
+# not also catch it) and NO gpu/wgpu/winit path (native OS dialogs only), so it
+# survives whatever killed porthole - including a GPU/driver crash.
+[[bin]]
+# Generic exe name ON PURPOSE - it must NOT contain "porthole", or a per-process proxy
+# tool (Clash Verge etc., common where Discord is blocked) auto-creates a rule for it,
+# routing/blocking the crash send along with porthole itself. The dialog still SAYS
+# "Porthole crashed" (proxy rules match the filename, not UI text).
+name = "crashreport"
+path = "src/main.rs"
+required-features = ["dialogs"]
+
+# Shared crash-reporter logic, used both by the standalone `crashreport` bin and by porthole
+# itself, which runs it in-process via `porthole --crash-report <log>` - so the reporter can ship
+# folded into porthole.exe with no separate binary.
+[lib]
+name = "porthole_report"
+path = "src/lib.rs"
+
+[features]
+default = ["dialogs", "https"]
+# The crash prompt, "Copy log" and opening the log folder; a server build without a desktop only sends.
+dialogs = ["dep:rfd", "dep:arboard", "dep:open"]
+# Bundled TLS; without it a report goes out through the system's curl.
+https = ["dep:ureq"]
+
+[dependencies]
+# Native OS dialogs (Win32 / GTK-or-portal / Cocoa) - no GPU, no window toolkit.
+rfd = { version = "0.15", optional = true }
+# Self-contained HTTPS (rustls, no OpenSSL/system curl). native-certs uses the OS
+# trust store instead of bundled Mozilla roots, so it works behind a VPN/proxy that
+# MITMs TLS with its own CA - exactly the networks that most need to reach us.
+ureq = { version = "2", features = ["native-certs"], optional = true }
+# Opens the Discord invite / log folder for the manual fallback.
+open = { version = "5", optional = true }
+# "Copy log" button - pure-Rust clipboard, no system libs. wayland-data-control adds the NATIVE
+# Wayland backend (wlr-data-control); without it arboard is X11-only and a Wayland session only gets
+# the copy via XWayland, which native Wayland apps do not reliably paste. arboard prefers Wayland
+# when WAYLAND_DISPLAY is set and falls back to X11 (x11rb) otherwise.
+arboard = { version = "3", features = ["wayland-data-control"], optional = true }
+# gzip the log before upload so it fits through heavy DPI throttling (e.g. RU nets
+# allow ~20KB to blocked domains). Pure-Rust backend, no zlib/C.
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+
+[target.'cfg(windows)'.dependencies]
+# The native crash dialog: TaskDialog (custom buttons + informational icon, unlike the
+# stock MessageBox rfd falls back to on Windows), plus AttachConsole for --send-only.
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_UI_Controls",
+    "Win32_System_Registry",
+] }

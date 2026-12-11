@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 52">
+<defs>
+    <radialGradient id="phole" cx="0.474" cy="0.470" r="0.5">
+      <stop offset="0" stop-color="#9CC0FF" stop-opacity="0.88"/>
+      <stop offset="0.16" stop-color="#6E9CF6" stop-opacity="0.62"/>
+      <stop offset="0.40" stop-color="#4C86F0" stop-opacity="0.26"/>
+      <stop offset="0.72" stop-color="#4C86F0" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#4C86F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<g transform="translate(1.2 1.6) scale(1.02)"><circle cx="26.5" cy="18.5" r="26" fill="url(#phole)"/>
+<path d="M12.5 44V17" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"></path><circle cx="26.5" cy="18.5" r="14" fill="none" stroke="currentColor" stroke-width="7.5"></circle></g><text x="64" y="39" font-size="44" font-weight="700" letter-spacing="-0.5" fill="currentColor">Porthole</text></svg>

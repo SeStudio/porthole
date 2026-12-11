@@ -1,0 +1,215 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  RUSTUP_TOOLCHAIN: nightly-2026-07-12
+  CARGO_INCREMENTAL: 0
+  PORTHOLE_DEFAULT_APP_ID: ${{ vars.PORTHOLE_DEFAULT_APP_ID || '480' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - id: version
+        run: |
+          version=$(python3 -c 'import tomllib; print(tomllib.load(open("Cargo.toml", "rb"))["workspace"]["package"]["version"])')
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_REF_TYPE" = tag ]]; then python3 packaging/release-notes.py "$GITHUB_REF_NAME"; fi
+      - name: Check committed third-party notices
+        run: python3 packaging/notices.py --check
+      - run: |
+          rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component clippy
+          cargo test --locked -p porthole-core
+          cargo clippy --locked -p porthole-core --all-targets
+      - name: Archive source and patched dependencies
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          git ls-files --recurse-submodules -z | tar --null -T - --transform "s,^,porthole-$VERSION/," -czf "porthole-$VERSION-source.tar.gz"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: release-source
+          path: '*-source.tar.gz'
+          if-no-files-found: error
+
+  build:
+    needs: check
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, platform: linux, arch: aarch64, target: aarch64-unknown-linux-gnu}
+          - {os: ubuntu-24.04, platform: linux, arch: x86_64, target: x86_64-unknown-linux-gnu}
+          - {os: ubuntu-24.04, platform: windows-msvc, arch: x86_64, target: x86_64-pc-windows-msvc}
+          - {os: ubuntu-24.04, platform: windows-gnu, arch: x86_64, target: x86_64-pc-windows-gnu}
+          - {os: macos-15, platform: macos, arch: aarch64, target: aarch64-apple-darwin}
+          - {os: macos-15-intel, platform: macos, arch: x86_64, target: x86_64-apple-darwin}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --target "${{ matrix.target }}"
+      - if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang llvm lld cmake pkg-config libssl-dev python3-venv python3-numpy p7zip-full
+      - if: matrix.platform == 'windows-gnu'
+        run: |
+          sudo apt-get install -y g++-mingw-w64-x86-64-posix
+          sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
+          sudo update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix
+      - name: Install cargo-xwin and LLVM 19
+        if: matrix.platform == 'windows-msvc'
+        run: |
+          sudo apt-get install -y clang-19 llvm-19 lld-19
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o cargo-xwin.tar.gz https://github.com/rust-cross/cargo-xwin/releases/download/v0.24.2/cargo-xwin-v0.24.2.x86_64-unknown-linux-musl.tar.gz
+          echo 'b17075336a26dbbb11e6ad02c91b198da175f2fab7e252ca60cce532ab61337d  cargo-xwin.tar.gz' | sha256sum --check
+          mkdir -p cargo-xwin-bin
+          tar -xzf cargo-xwin.tar.gz -C cargo-xwin-bin cargo-xwin
+          ln -s /usr/lib/llvm-19/bin/clang cargo-xwin-bin/clang-cl
+          cargo-xwin-bin/clang-cl --version
+          echo /usr/lib/llvm-19/bin >> "$GITHUB_PATH"
+          echo "$RUNNER_TEMP/cargo-xwin-bin" >> "$GITHUB_PATH"
+      - if: matrix.platform == 'linux'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/zig"
+          "$RUNNER_TEMP/zig/bin/pip" install ziglang==0.16.0
+          "$RUNNER_TEMP/zig/bin/python" -c 'import ziglang; from pathlib import Path; print(Path(ziglang.__path__[0]))' >> "$GITHUB_PATH"
+          cargo install --locked cargo-zigbuild --version 0.23.4
+      - run: cargo install --locked dump_syms --version 2.3.9
+      - name: Build and collect runtime files
+        env:
+          XWIN_ACCEPT_LICENSE: 1
+          PORTHOLE_REPORT_URL: ${{ vars.PORTHOLE_REPORT_URL }}
+        run: packaging/build.sh "${{ matrix.platform }}" "${{ matrix.arch }}"
+      - name: Test macOS update installation
+        if: matrix.platform == 'macos' && matrix.arch == 'aarch64'
+        run: cargo test --locked -p porthole-app --bin porthole dmg_update_preserves_installed_bundle_on_version_mismatch
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: slice-${{ matrix.platform }}-${{ matrix.arch }}
+          path: dist/*.zip
+          compression-level: 0
+          if-no-files-found: error
+
+  assemble:
+    needs: [build, check]
+    strategy:
+      matrix:
+        include:
+          - {os: ubuntu-24.04, platform: linux}
+          - {os: ubuntu-24.04, platform: windows}
+          - {os: macos-15, platform: macos}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: slice-${{ matrix.platform }}-*
+          path: dist
+          merge-multiple: true
+      - name: Assemble desktop downloads
+        env:
+          VERSION: ${{ needs.check.outputs.version }}
+          PLATFORM: ${{ matrix.platform }}
+        run: |
+          packaging/distribute.sh "$PLATFORM" "$VERSION"
+          mkdir assets
+          case "$PLATFORM" in
+            windows) cp dist/*-windows-x86_64.zip assets/ ;;
+            macos) cp dist/porthole-"$VERSION"-macos-{aarch64,x86_64,universal}.dmg assets/ ;;
+            linux) cp dist/porthole-"$VERSION"-linux-{aarch64,x86_64,universal}.zip assets/ ;;
+          esac
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: release-${{ matrix.platform }}
+          path: assets/*
+          compression-level: 0
+          if-no-files-found: error
+
+  smoke:
+    needs: [assemble, check]
+    strategy:
+      matrix:
+        include:
+          - {os: ubuntu-24.04, platform: linux}
+          - {os: ubuntu-24.04-arm, platform: linux}
+          - {os: windows-2022, platform: windows}
+          - {os: macos-15, platform: macos}
+          - {os: macos-15-intel, platform: macos}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: release-${{ matrix.platform }}
+          path: dist
+      - if: runner.os == 'Linux'
+        env:
+          VERSION: ${{ needs.check.outputs.version }}
+        run: packaging/check-linux.sh dist "$VERSION"
+      - if: runner.os == 'macOS'
+        env:
+          VERSION: ${{ needs.check.outputs.version }}
+        run: |
+          arch=$(uname -m)
+          slice=$arch
+          if [[ "$arch" == arm64 ]]; then slice=aarch64; fi
+          packaging/check-dmg.sh "dist/porthole-$VERSION-macos-$slice.dmg" "$VERSION" "$arch"
+          packaging/check-dmg.sh "dist/porthole-$VERSION-macos-universal.dmg" "$VERSION"
+      - if: runner.os == 'Windows'
+        timeout-minutes: 10
+        env:
+          VERSION: ${{ needs.check.outputs.version }}
+        shell: pwsh
+        run: |
+          Expand-Archive "dist/porthole-$env:VERSION-windows-x86_64.zip" app
+          ./packaging/check-windows.ps1 -Version $env:VERSION -DefaultAppId $env:PORTHOLE_DEFAULT_APP_ID
+  publish:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: [assemble, smoke]
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: release-*
+          path: assets
+          merge-multiple: true
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 packaging/release-notes.py "$GITHUB_REF_NAME" > notes.md
+          (cd assets && sha256sum * > ../SHA256SUMS)
+          mv SHA256SUMS assets/
+          gh release create "$GITHUB_REF_NAME" assets/* --verify-tag --title "Porthole ${GITHUB_REF_NAME#v}" --notes-file notes.md

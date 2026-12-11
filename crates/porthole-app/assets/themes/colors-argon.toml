@@ -1,0 +1,17 @@
+name = "Argon"
+
+[colors]
+background = "#100B06"
+text = "#FBF1DD"
+primary = "#A34C08"
+success = "#A5CD86"
+warning = "#FFD783"
+danger = "#F88B77"
+panel = "#16100A"
+muted = "#C8B8A5"
+name = "#FFCF60"
+support = "#EBB785"
+support_strong = "#FF853B"
+icon = "#F2D6B2"
+danger_surface = "#39201C"
+warning_surface = "#382B16"

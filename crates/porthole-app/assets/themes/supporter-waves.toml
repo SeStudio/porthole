@@ -1,0 +1,9 @@
+name = "Waves"
+
+[background]
+image = "supporter-waves.svg"
+panel_blur = 4
+
+[panels]
+header = true
+opacity = 0.65

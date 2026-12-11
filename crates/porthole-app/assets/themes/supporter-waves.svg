@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="depth" cx=".2" cy=".9" r="1"><stop stop-color="#344762"/><stop offset=".46" stop-color="#18283c"/><stop offset="1" stop-color="#10192b"/></radialGradient>
+    <linearGradient id="metal" x2="1" y2=".22"><stop stop-color="#b69250"/><stop offset=".25" stop-color="#ffe2a1"/><stop offset=".61" stop-color="#dce6f6"/><stop offset="1" stop-color="#7798c3"/></linearGradient>
+    <path id="ripple" d="M-200 516C60 578 180 812 486 737S887 306 1190 391s330 184 610 46" fill="none"/>
+    <g id="ribbon" stroke="url(#metal)" stroke-width="2.6">
+      <use xlink:href="#ripple" y="0"/>
+      <use xlink:href="#ripple" y="13"/>
+      <use xlink:href="#ripple" y="26"/>
+      <use xlink:href="#ripple" y="39"/>
+      <use xlink:href="#ripple" y="52"/>
+      <use xlink:href="#ripple" y="65"/>
+      <use xlink:href="#ripple" y="78"/>
+      <use xlink:href="#ripple" y="91"/>
+      <use xlink:href="#ripple" y="104"/>
+      <use xlink:href="#ripple" y="117"/>
+      <use xlink:href="#ripple" y="130"/>
+      <use xlink:href="#ripple" y="143"/>
+      <use xlink:href="#ripple" y="156"/>
+      <use xlink:href="#ripple" y="169"/>
+    </g>
+  </defs>
+  <rect width="1600" height="900" fill="url(#depth)"/>
+  <use xlink:href="#ribbon" opacity=".86"/>
+  <use xlink:href="#ribbon" transform="translate(-60 -269) rotate(-8 800 450)" opacity=".26"/>
+</svg>

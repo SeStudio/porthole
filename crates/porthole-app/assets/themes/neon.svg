@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="glass" gradientUnits="userSpaceOnUse" x1="220" y1="920" x2="1700" y2="255">
+      <stop stop-color="#69ecff"/><stop offset=".45" stop-color="#ad81ff"/>
+      <stop offset=".77" stop-color="#ef84bc"/><stop offset="1" stop-color="#ad81ff"/>
+    </linearGradient>
+    <radialGradient id="exposure">
+      <stop stop-color="white"/><stop offset=".38" stop-color="white" stop-opacity=".83"/>
+      <stop offset=".76" stop-color="white" stop-opacity=".32"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="falloff" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080">
+      <ellipse cx="1700" cy="375" rx="810" ry="535" fill="url(#exposure)"/>
+      <ellipse cx="340" cy="934" rx="795" ry="525" fill="url(#exposure)"/>
+    </mask>
+    <filter id="bloom" x="-10%" y="-18%" width="120%" height="136%"><feGaussianBlur stdDeviation="8"/></filter>
+    <g id="fold" stroke="url(#glass)" fill="none" stroke-linecap="round">
+      <path d="M-130 637 C180 767 368 929 668 646 940 477 1003 508 1236 432 1456 360 1522 500 1782 257 1910 137 1965 -21 2080 -36"/>
+      <path d="M-130 659 C180 732 368 955 668 681 940 505 1003 478 1236 415 1456 355 1522 531 1782 291 1910 173 1965 15 2080 -7"/>
+      <path d="M-130 681 C180 698 368 981 668 716 940 534 1003 448 1236 397 1456 349 1522 561 1782 326 1910 209 1965 52 2080 22"/>
+      <path d="M-130 703 C180 664 368 1006 668 750 940 562 1003 418 1236 380 1456 344 1522 592 1782 360 1910 246 1965 88 2080 50"/>
+      <path d="M-130 725 C180 629 368 1032 668 785 940 590 1003 388 1236 363 1456 339 1522 623 1782 394 1910 282 1965 124 2080 79"/>
+      <path d="M-130 747 C180 594 368 1058 668 820 940 619 1003 358 1236 345 1456 333 1522 653 1782 429 1910 318 1965 161 2080 108"/>
+      <path d="M-130 769 C180 560 368 1084 668 855 940 647 1003 328 1236 328 1456 328 1522 684 1782 463 1910 354 1965 197 2080 137"/>
+      <path d="M-130 791 C180 526 368 1110 668 890 940 675 1003 298 1236 311 1456 323 1522 715 1782 497 1910 390 1965 233 2080 166"/>
+      <path d="M-130 813 C180 491 368 1136 668 925 940 704 1003 268 1236 293 1456 317 1522 745 1782 532 1910 426 1965 270 2080 195"/>
+      <path d="M-130 835 C180 456 368 1162 668 960 940 732 1003 238 1236 276 1456 312 1522 776 1782 566 1910 462 1965 306 2080 224"/>
+      <path d="M-130 857 C180 422 368 1187 668 994 940 760 1003 208 1236 259 1456 307 1522 807 1782 600 1910 499 1965 342 2080 252"/>
+      <path d="M-130 879 C180 388 368 1213 668 1029 940 789 1003 178 1236 241 1456 301 1522 837 1782 635 1910 535 1965 379 2080 281"/>
+      <path d="M-130 901 C180 353 368 1239 668 1064 940 817 1003 148 1236 224 1456 296 1522 868 1782 669 1910 571 1965 415 2080 310"/>
+    </g>
+    <g id="echo" fill="none" stroke="url(#glass)">
+      <path d="M-100 891 C280 546 432 659 625 841 S941 1194 1148 986"/>
+      <path d="M-100 909 C280 578 432 676 625 859 S941 1180 1148 964"/>
+      <path d="M-100 927 C280 610 432 693 625 878 S941 1166 1148 941"/>
+      <path d="M-100 945 C280 642 432 710 625 896 S941 1151 1148 919"/>
+      <path d="M-100 963 C280 674 432 727 625 915 S941 1137 1148 896"/>
+      <path d="M-100 981 C280 706 432 744 625 933 S941 1123 1148 874"/>
+    </g>
+  </defs>
+  <rect width="1920" height="1080" fill="#000000"/>
+  <g mask="url(#falloff)">
+    <use xlink:href="#fold" stroke-width="14" opacity=".57" filter="url(#bloom)"/>
+    <use xlink:href="#echo" stroke-width="2" opacity=".43"/>
+    <use xlink:href="#fold" stroke-width="3.7" opacity=".96"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+# Halloween: witchcraft. A background only: cauldrons, flasks, beakers, candy and witch hats.
+# Its colours come from the scheme the player wears (theme::SCHEMES).
+name = "Witchcraft"
+
+[background]
+image = "halloween-witchcraft.svg"
+panel_blur = 4
+
+[panels]
+header = false
+opacity = 0.6

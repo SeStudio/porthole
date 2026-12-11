@@ -1,0 +1,21 @@
+# Pumpkin Orange: warm near-black panels, a pumpkin red-orange accent and blue names.
+name = "Pumpkin Orange"
+
+[colors]
+background = "#110F0E"
+text = "#F2EDE9"
+primary = "#EC6440"
+success = "#4DBE6E"
+warning = "#F0973C"
+danger = "#E2346A"
+panel = "#221C1A"
+muted = "#B0A6A0"
+name = "#8DAEEB"
+support = "#E76388"
+support_strong = "#EE7CA1"
+icon = "#E2DBD6"
+overlay = "#FFFFFF"
+scrim = "#000000"
+danger_surface = "#7A1F3A"
+warning_surface = "#5A3E16"
+banner = "#EC64408C"

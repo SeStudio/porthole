@@ -1,0 +1,8 @@
+name = "Snowbound"
+
+[background]
+image = "winter-whiteout.svg"
+panel_blur = 0
+
+[panels]
+opacity = 0.56

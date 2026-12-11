@@ -1,0 +1,11 @@
+# Halloween: pumpkins and ghosts. A background only: the picture, a blur behind the panels and how solid the
+# panels are over it. Its colours come from the scheme the player wears (theme::SCHEMES).
+name = "Pumpkins and ghosts"
+
+[background]
+image = "halloween-pumpkins-ghosts.svg"
+panel_blur = 4
+
+[panels]
+header = false
+opacity = 0.6

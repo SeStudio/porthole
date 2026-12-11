@@ -1,0 +1,37 @@
+cargo-features = ["trim-paths"]
+
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+default-members = ["crates/porthole-app"]
+exclude = ["vendor/*"]
+
+[workspace.package]
+version = "4.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+bytes = "1"
+thiserror = "2"
+tokio = { version = "1", default-features = false }
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+debug = 2
+strip = false
+trim-paths = "all"
+
+[patch.crates-io]
+fontdb = { path = "vendor/fontdb" }
+steamworks = { path = "vendor/steamworks-rs" }
+iced_wgpu = { path = "vendor/iced/wgpu" }
+iced_winit = { path = "vendor/iced/winit" }
+iced_widget = { path = "vendor/iced/widget" }
+iced_tiny_skia = { path = "vendor/iced/tiny_skia" }
+clipboard_x11 = { path = "vendor/window_clipboard/x11" }
+cryoglyph = { path = "vendor/cryoglyph" }
+wgpu-hal = { path = "vendor/wgpu/wgpu-hal" }

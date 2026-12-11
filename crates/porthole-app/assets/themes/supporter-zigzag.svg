@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="depth" cx=".78" cy=".9" r="1"><stop stop-color="#374b60"/><stop offset=".46" stop-color="#1b2b3c"/><stop offset="1" stop-color="#10192b"/></radialGradient>
+    <linearGradient id="metal" x2="1" y2=".22"><stop stop-color="#b69250"/><stop offset=".25" stop-color="#f5e1b5"/><stop offset=".61" stop-color="#e6e9e9"/><stop offset="1" stop-color="#7798c3"/></linearGradient>
+    <path id="chevron" d="M-260 360 12 480 285 342 652 610 940 462 1325 738 1615 582 1880 750" fill="none"/>
+    <g id="ribbon" stroke="url(#metal)" stroke-width="2.6">
+      <use xlink:href="#chevron" y="0"/>
+      <use xlink:href="#chevron" y="13"/>
+      <use xlink:href="#chevron" y="26"/>
+      <use xlink:href="#chevron" y="39"/>
+      <use xlink:href="#chevron" y="52"/>
+      <use xlink:href="#chevron" y="65"/>
+      <use xlink:href="#chevron" y="78"/>
+      <use xlink:href="#chevron" y="91"/>
+      <use xlink:href="#chevron" y="104"/>
+      <use xlink:href="#chevron" y="117"/>
+      <use xlink:href="#chevron" y="130"/>
+      <use xlink:href="#chevron" y="143"/>
+      <use xlink:href="#chevron" y="156"/>
+      <use xlink:href="#chevron" y="169"/>
+    </g>
+  </defs>
+  <rect width="1600" height="900" fill="url(#depth)"/>
+  <use xlink:href="#ribbon" opacity=".86"/>
+  <use xlink:href="#ribbon" transform="translate(-60 -269) rotate(8 800 450)" opacity=".26"/>
+</svg>

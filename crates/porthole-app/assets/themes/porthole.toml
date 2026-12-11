@@ -1,0 +1,65 @@
+# Porthole's built-in look, every value it has. Copy this file to the themes folder next to
+# your config.toml (Settings shows the path), rename it, change what you like, and pick it
+# under Settings > Theme. Any key you leave out keeps the value below.
+#
+# Colours are "#RRGGBB" or "#RRGGBBAA".
+
+name = "Porthole"
+
+[colors]
+background = "#14171C"       # the window
+text = "#E7E9EC"             # body text
+primary = "#4C86F0"          # the accent: Create, Join, filled buttons, selection
+success = "#40BC63"          # online, healthy link, approve
+warning = "#E0A54B"          # amber: degraded, mismatch, notices
+danger = "#E2585C"           # red: errors, kick, ban
+panel = "#1C1F24"            # cards and panels, a step above the background
+muted = "#B3BAC4"            # hints, labels, secondary values
+name = "#8CB8FF"             # member and player names
+support = "#E76388"          # the "support us" pink
+support_strong = "#EE7CA1"
+icon = "#DBE0E8"             # symbolic icons and light chip labels
+overlay = "#FFFFFF"          # layered at low alpha for hover fills, dividers, badges
+                             # (white on a dark theme; use #000000 for a light one)
+scrim = "#000000"            # behind a modal
+danger_surface = "#8C383D"   # solid fill behind an error bar or toast
+warning_surface = "#59471A"  # solid fill behind a warning badge
+
+[shape]
+radius_small = 2             # grips, progress bars
+radius_chip = 4              # badges, list rows
+radius_control = 6           # small controls, outlined boxes
+radius_button = 9            # every button, input and dropdown
+radius_panel = 16            # modal cards and the main panels
+
+# A font of your own: the family name, and the .ttf or .otf placed next to this file.
+# Loaded when Porthole starts, so a change here needs a restart. Leave the section out to
+# keep the bundled DejaVu Sans; a wider font may not fit every button label.
+# [font]
+# family = "Inter"
+# file = "Inter-Regular.ttf"
+
+# A picture behind the whole window, for a theme that wants one (a theme pack usually). Leave
+# the section out and the flat background colour above stands, which is how the built-in look
+# and every plain theme render. Put the image next to this file. Give the panels a translucent
+# colour (an #RRGGBBAA panel/background) so the picture shows through them; a blur softens it so
+# that reads as frosted glass without a per-panel effect, and dim lays a scrim over it to keep
+# text readable on a busy picture.
+# [background]
+# image = "backdrop.svg"     # an .svg (scales crisply) or a .png/.jpg/.webp next to this file, covers the window
+# blur = 10                  # blur applied once at load (0 = sharp); an SVG is rasterized first, so this works for it too
+# panel_blur = 6             # blur of the picture seen through the panels only; the open background stays sharp
+# dim = "#0B0E1266"          # a scrim colour (#RRGGBBAA) over the picture; omit for none
+#
+# Inside an SVG, a group with id "porthole-members", "porthole-chat" or "porthole-sharing" is drawn
+# inside that panel instead of across the window: it keeps the place and size it has relative to
+# the panel in the 1920x1080 design frame (members x30 y150 790x740, chat x850 y150 1040x740,
+# sharing x30 y910 1860x150) however the window is sized, and the chat group moves to the members
+# panel while the chat is folded away. Everything outside those groups is the full-window picture.
+
+# Whether the header (the bar with the status and the top buttons) gets a panel of its own. By
+# default it has none: its buttons and labels sit on the picture, on dark strips that keep them
+# legible.
+# [panels]
+# header = true
+# gapless = true            # join panes with shared dividers by default

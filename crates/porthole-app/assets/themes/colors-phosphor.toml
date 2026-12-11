@@ -1,0 +1,17 @@
+name = "Phosphor"
+
+[colors]
+background = "#030905"
+text = "#DCFAE4"
+primary = "#258447"
+success = "#7AF0A6"
+warning = "#F5CD71"
+danger = "#FF9191"
+panel = "#07140A"
+muted = "#A1BBAB"
+name = "#81FFA9"
+support = "#A3FFB7"
+support_strong = "#54D981"
+icon = "#C1E7CF"
+danger_surface = "#381F21"
+warning_surface = "#352F1C"

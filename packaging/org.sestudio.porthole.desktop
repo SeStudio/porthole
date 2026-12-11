@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Porthole
+Comment=Connect to multiplayer games with friends
+Exec=porthole
+Icon=org.sestudio.porthole
+Categories=Network;Game;
+Terminal=false

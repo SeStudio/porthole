@@ -1,0 +1,53 @@
+accepted = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "MPL-2.0",
+    "Unicode-3.0",
+    "Unicode-DFS-2016",
+    "CC0-1.0",
+    "0BSD",
+    "BSL-1.0",
+    "Unlicense",
+    "OpenSSL",
+    # webpki-roots ships the Mozilla CA-certificate bundle under this permissive data license
+    # (redistribution allowed, no copyleft). Pulled in by the in-binary crash reporter's ureq/rustls.
+    "CDLA-Permissive-2.0",
+]
+
+# Native code compiled by build dependencies is handled in packaging/notices.py.
+ignore-build-dependencies = true
+ignore-dev-dependencies = true
+
+# The desktop and server packages share one set of notices.
+targets = [
+    "x86_64-unknown-linux-gnu",
+    "aarch64-unknown-linux-gnu",
+    "x86_64-pc-windows-msvc",
+    "x86_64-pc-windows-gnu",
+    "x86_64-apple-darwin",
+    "aarch64-apple-darwin",
+]
+
+[private]
+ignore = true
+
+[iced_tiny_skia.clarify]
+license = "MIT"
+files = [{ path = "../LICENSE", checksum = "fc9086ba4eba4b77e4c603906362742bc3715ffa2c7810c6074fe7780d3a0398" }]
+
+[iced_wgpu.clarify]
+license = "MIT"
+files = [{ path = "../LICENSE", checksum = "fc9086ba4eba4b77e4c603906362742bc3715ffa2c7810c6074fe7780d3a0398" }]
+
+[iced_widget.clarify]
+license = "MIT"
+files = [{ path = "../LICENSE", checksum = "fc9086ba4eba4b77e4c603906362742bc3715ffa2c7810c6074fe7780d3a0398" }]
+
+[iced_winit.clarify]
+license = "MIT"
+files = [{ path = "../LICENSE", checksum = "fc9086ba4eba4b77e4c603906362742bc3715ffa2c7810c6074fe7780d3a0398" }]

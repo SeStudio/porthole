@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240">
+  <!-- Supporter banner "Gold": a dark strip with one soft gold sheen rising from the left, kept
+       dim so the gold name, badge and frame drawn over it stay the brightest gold on the row. -->
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A2416"/>
+      <stop offset="0.45" stop-color="#1A1812"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.12" cy="0.85" r="0.75">
+      <stop offset="0" stop-color="#E0B45A" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#C9963E" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#C9963E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadex" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.55" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1200" height="240" fill="#fff"/></mask>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11"/>
+      <feColorMatrix values="0 0 0 0 0.6  0 0 0 0 0.5  0 0 0 0 0.3  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+  <g mask="url(#fade)">
+    <rect width="1200" height="240" fill="url(#base)"/>
+    <rect width="1200" height="240" fill="url(#sheen)"/>
+    <g fill="none" stroke="#E6BC62" stroke-opacity="0.09" stroke-width="2">
+      <path d="M-40 250 L300 -10"/>
+      <path d="M40 250 L380 -10"/>
+      <path d="M120 250 L460 -10"/>
+      <path d="M200 250 L540 -10"/>
+    </g>
+    <rect width="1200" height="240" filter="url(#grain)"/>
+  </g>
+</svg>

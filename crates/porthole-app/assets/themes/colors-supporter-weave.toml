@@ -1,0 +1,18 @@
+name = "Weave"
+
+[colors]
+background = "#141317"
+panel = "#211F21"
+text = "#FFF8E4"
+muted = "#D1C7B5"
+primary = "#7C621C"
+name = "#F8D987"
+icon = "#F6E9BA"
+support = "#ECC75A"
+support_strong = "#FFF0AC"
+warning = "#FFE69C"
+success = "#89C3A6"
+danger = "#A04E52"
+warning_surface = "#4D361E"
+danger_surface = "#502928"
+banner = "#ECC75A65"

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 240">
+  <defs>
+<g id="holly"><path d="M0 0Q-14-15-8-22q10 4 8-16 11 9 18-10 9 19-2 27 12 3-2 11 1 10-14 10Z" fill="#397652"/><path d="M0 0q13-22 18-46" fill="none" stroke="#92ad69" stroke-width="1.8"/></g><g id="berries"><circle cx="-5" r="6" fill="#ce4041"/><circle cx="5" cy="2" r="6" fill="#a72537"/><circle cy="-7" r="6" fill="#ef6352"/><circle cx="-2" cy="-9" r="1.5" fill="#ffd09f"/></g>
+  </defs>
+  <rect width="1200" height="240" fill="#193d38"/>
+  <path d="M-30 143Q130 93 285 125T595 117T903 124T1230 108" fill="none" stroke="#ba976e" stroke-width="6"/>
+  <g transform="translate(25 126) rotate(-8)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(-62.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(4.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(79.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(164 113) rotate(10)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(103.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(169.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(244.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(308 129) rotate(-8)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(-62.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(4.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(79.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(460 136) rotate(10)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(-62.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(4.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(79.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(613 117) rotate(-8)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(103.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(169.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(244.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(770 111) rotate(10)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(-62.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(4.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(79.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(920 126) rotate(-8)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(-62.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(4.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(79.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(1080 125) rotate(10)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(103.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(169.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(244.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+  <g transform="translate(1194 114) rotate(-8)">
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(-62.0) scale(0.80)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(4.0) scale(0.91)"/>
+  <use xlink:href="#holly" transform="translate(0.0 0.0) rotate(79.0) scale(0.67)"/>
+  <use xlink:href="#berries" transform="translate(0.0 0.0) rotate(0.0) scale(0.85)"/>
+</g>
+
+</svg>

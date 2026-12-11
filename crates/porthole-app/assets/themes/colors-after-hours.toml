@@ -1,0 +1,17 @@
+name = "After Hours"
+
+[colors]
+background = "#100A11"
+text = "#F7ECED"
+primary = "#976000"
+success = "#8EDCB4"
+warning = "#F8CE7B"
+danger = "#FC718A"
+panel = "#1A1018"
+muted = "#C6B3BF"
+name = "#FF939C"
+support = "#C6A3ED"
+support_strong = "#AD86FF"
+icon = "#E7CCD9"
+danger_surface = "#3D202D"
+warning_surface = "#37291D"

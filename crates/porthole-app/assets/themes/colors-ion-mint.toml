@@ -1,0 +1,17 @@
+name = "Ion Mint"
+
+[colors]
+background = "#060F11"
+text = "#E9F7F2"
+primary = "#007B62"
+success = "#86E5AC"
+warning = "#F3CA86"
+danger = "#FF8993"
+panel = "#09191B"
+muted = "#ACC4BE"
+name = "#8DB1FF"
+support = "#B0BDDF"
+support_strong = "#FFAC78"
+icon = "#CCE3DA"
+danger_surface = "#382029"
+warning_surface = "#342B1C"

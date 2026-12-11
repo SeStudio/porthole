@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240"><defs><linearGradient id="silk"><stop stop-color="#735c45"/><stop offset=".42" stop-color="#e2c997"/><stop offset="1" stop-color="#776151"/></linearGradient><linearGradient id="blue"><stop stop-color="#766854"/><stop offset=".28" stop-color="#9caeb7"/><stop offset=".52" stop-color="#a3c6df"/><stop offset=".78" stop-color="#718da7"/><stop offset="1" stop-color="#786954"/></linearGradient></defs><rect width="1200" height="240" fill="#221e20"/><g fill="none" stroke="url(#silk)" stroke-width="3.6" opacity=".79">
+    <path d="M-80 -64q200 98 440 0t440 0 440 0"/>
+    <path stroke="url(#blue)" d="M-80 -42q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 -20q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 2q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 24q200 98 440 0t440 0 440 0"/>
+    <path stroke="url(#blue)" d="M-80 46q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 68q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 90q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 112q200 98 440 0t440 0 440 0"/>
+    <path stroke="url(#blue)" d="M-80 134q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 156q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 178q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 200q200 98 440 0t440 0 440 0"/>
+    <path stroke="url(#blue)" d="M-80 222q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 244q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 266q200 98 440 0t440 0 440 0"/>
+    <path d="M-80 288q200 98 440 0t440 0 440 0"/></g><g fill="none" stroke="#ccaa83" stroke-width="2.8" opacity=".32">    <path d="M-80 -48q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 -23q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 2q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 27q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 52q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 77q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 102q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 127q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 152q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 177q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 202q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 227q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 252q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 277q200 43 440 0t440 0 440 0"/>
+    <path d="M-80 302q200 43 440 0t440 0 440 0"/></g></svg>

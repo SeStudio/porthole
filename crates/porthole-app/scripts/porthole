@@ -1,0 +1,45 @@
+#!/bin/sh
+set -eu
+
+launcher=$(readlink -f -- "$0")
+root=${launcher%/*}
+unset PORTHOLE_PORTABLE_ROOT
+if [ -f "$root/.porthole-portable" ] && [ ! -f /.flatpak-info ]; then
+    export PORTHOLE_PORTABLE_ROOT="$root"
+    if [ -f "$root/.porthole-updates/current" ]; then
+        IFS= read -r active < "$root/.porthole-updates/current" || active=
+        case "$active" in
+            ''|.*|*[!a-zA-Z0-9.-]*) ;;
+            release-*)
+                next=$root/.porthole-updates/$active
+                if [ -f "$next/.porthole-portable" ]; then root=$next; fi
+                ;;
+        esac
+    fi
+fi
+selection=${PORTHOLE_ARCH:-auto}
+case "$selection" in
+    auto) arch=$(uname -m) ;;
+    aarch|arm) arch=aarch64 ;;
+    *) arch=$selection ;;
+esac
+
+case "$arch" in
+    aarch64|arm64)
+        binary=$root/linux-aarch64/porthole
+        # An x86-only install can run under FEX on SteamOS.
+        if [ "$selection" = auto ] && [ ! -e "$binary" ]; then
+            binary=$root/linux-x86_64/porthole
+        fi
+        ;;
+    x86_64|amd64) binary=$root/linux-x86_64/porthole ;;
+    *)
+        printf '%s\n' "Unsupported Linux architecture '$arch'. Set PORTHOLE_ARCH to auto, aarch64 (arm64, aarch, arm) or x86_64 (amd64)." >&2
+        exit 1
+        ;;
+esac
+if [ ! -f "$binary" ] || [ ! -x "$binary" ]; then
+    printf '%s\n' "Missing or non-executable Porthole binary: $binary" >&2
+    exit 1
+fi
+exec "$binary" "$@"

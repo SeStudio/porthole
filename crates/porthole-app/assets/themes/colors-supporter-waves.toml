@@ -1,0 +1,18 @@
+name = "Waves"
+
+[colors]
+background = "#101B2D"
+panel = "#18273B"
+text = "#F4F5FA"
+muted = "#C2D0DC"
+primary = "#406186"
+name = "#FFDF93"
+icon = "#DDE7F4"
+support = "#EAC677"
+support_strong = "#FFE8AC"
+warning = "#EFC789"
+success = "#9BCAB0"
+danger = "#A04E52"
+warning_surface = "#49412A"
+danger_surface = "#502E35"
+banner = "#ABC4E752"

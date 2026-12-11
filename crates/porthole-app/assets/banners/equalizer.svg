@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="levels" gradientUnits="userSpaceOnUse" x1="0" y1="158" x2="0" y2="82"><stop stop-color="#207987"/><stop offset=".34" stop-color="#59e3cb"/><stop offset=".7" stop-color="#deb6f7"/><stop offset="1" stop-color="#ff709e"/></linearGradient>
+    <pattern id="slots" patternUnits="userSpaceOnUse" width="20" height="9"><path d="M0 0h20v3.2H0z" fill="#09111e"/></pattern>
+  </defs>
+  <rect width="1200" height="240" fill="#0d1422"/>
+  <path d="M0 161h1200" stroke="#2e4052"/>
+  <g fill="url(#levels)">
+    <rect x="8" y="136" width="14" height="22"/>
+    <rect x="38" y="125" width="14" height="33"/>
+    <rect x="68" y="115" width="14" height="43"/>
+    <rect x="98" y="104" width="14" height="54"/>
+    <rect x="128" y="115" width="14" height="43"/>
+    <rect x="158" y="136" width="14" height="22"/>
+    <rect x="188" y="147" width="14" height="11"/>
+    <rect x="218" y="136" width="14" height="22"/>
+    <rect x="248" y="115" width="14" height="43"/>
+    <rect x="278" y="93" width="14" height="65"/>
+    <rect x="308" y="82" width="14" height="76"/>
+    <rect x="338" y="104" width="14" height="54"/>
+    <rect x="368" y="125" width="14" height="33"/>
+    <rect x="398" y="136" width="14" height="22"/>
+    <rect x="428" y="125" width="14" height="33"/>
+    <rect x="458" y="115" width="14" height="43"/>
+    <rect x="488" y="125" width="14" height="33"/>
+    <rect x="518" y="136" width="14" height="22"/>
+    <rect x="548" y="147" width="14" height="11"/>
+    <rect x="578" y="136" width="14" height="22"/>
+    <rect x="608" y="125" width="14" height="33"/>
+    <rect x="638" y="115" width="14" height="43"/>
+    <rect x="668" y="93" width="14" height="65"/>
+    <rect x="698" y="104" width="14" height="54"/>
+    <rect x="728" y="125" width="14" height="33"/>
+    <rect x="758" y="136" width="14" height="22"/>
+    <rect x="788" y="125" width="14" height="33"/>
+    <rect x="818" y="115" width="14" height="43"/>
+    <rect x="848" y="104" width="14" height="54"/>
+    <rect x="878" y="82" width="14" height="76"/>
+    <rect x="908" y="93" width="14" height="65"/>
+    <rect x="938" y="115" width="14" height="43"/>
+    <rect x="968" y="136" width="14" height="22"/>
+    <rect x="998" y="147" width="14" height="11"/>
+    <rect x="1028" y="136" width="14" height="22"/>
+    <rect x="1058" y="125" width="14" height="33"/>
+    <rect x="1088" y="115" width="14" height="43"/>
+    <rect x="1118" y="104" width="14" height="54"/>
+    <rect x="1148" y="115" width="14" height="43"/>
+    <rect x="1178" y="136" width="14" height="22"/>
+  </g>
+  <rect x="0" y="82" width="1200" height="76" fill="url(#slots)"/>
+</svg>

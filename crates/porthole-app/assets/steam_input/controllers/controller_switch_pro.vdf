@@ -1,0 +1,1071 @@
+"controller_mappings"
+{
+	"version"		"3"
+	"revision"		"2"
+	"title"		"#title"
+	"description"		"#description"
+	"controller_type"		"controller_switch_pro"
+	"major_revision"		"0"
+	"minor_revision"		"0"
+	"Timestamp"		"1795190400"
+	"actions"
+	{
+		"menu"
+		{
+			"title"		"#Set_Menu"
+			"legacy_set"		"0"
+			"StickPadGyro"
+			{
+				"scroll"
+				{
+					"title"		"#Action_Scroll"
+					"input_mode"		"joystick_move"
+				}
+			}
+			"Button"
+			{
+				"nav_up"		"#Action_Up"
+				"nav_down"		"#Action_Down"
+				"nav_left"		"#Action_Left"
+				"nav_right"		"#Action_Right"
+				"select"		"#Action_Select"
+				"back"		"#Action_Back"
+				"previous"		"#Action_Previous"
+				"next"		"#Action_Next"
+			}
+		}
+		"pointer"
+		{
+			"title"		"#Set_Pointer"
+			"legacy_set"		"0"
+			"StickPadGyro"
+			{
+				"scroll"
+				{
+					"title"		"#Action_Scroll"
+					"input_mode"		"joystick_move"
+				}
+				"pointer"
+				{
+					"title"		"#Action_Pointer"
+					"input_mode"		"absolute_mouse"
+				}
+			}
+			"Button"
+			{
+				"nav_up"		"#Action_Up"
+				"nav_down"		"#Action_Down"
+				"nav_left"		"#Action_Left"
+				"nav_right"		"#Action_Right"
+				"select"		"#Action_Select"
+				"back"		"#Action_Back"
+				"previous"		"#Action_Previous"
+				"next"		"#Action_Next"
+				"click"		"#Action_Click"
+				"right_click"		"#Action_RightClick"
+			}
+		}
+	}
+	"localization"
+	{
+		"english"
+		{
+			"title"		"Switch Pro"
+			"description"		"Moving around Porthole's window"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Up"
+			"Action_Down"		"Down"
+			"Action_Left"		"Left"
+			"Action_Right"		"Right"
+			"Action_Select"		"Select"
+			"Action_Back"		"Back"
+			"Action_Previous"		"Previous"
+			"Action_Next"		"Next"
+			"Action_Scroll"		"Scroll"
+			"Set_Pointer"		"Menu with pointer"
+			"Action_Pointer"		"Pointer"
+			"Action_Click"		"Click"
+			"Action_RightClick"		"Right click"
+		}
+		"arabic"
+		{
+			"title"		"Switch Pro"
+			"description"		"التنقل في نافذة Porthole"
+			"Set_Menu"		"القائمة"
+			"Action_Up"		"أعلى"
+			"Action_Down"		"أسفل"
+			"Action_Left"		"يسار"
+			"Action_Right"		"يمين"
+			"Action_Select"		"تحديد"
+			"Action_Back"		"رجوع"
+			"Action_Previous"		"السابق"
+			"Action_Next"		"التالي"
+			"Action_Scroll"		"تمرير"
+			"Set_Pointer"		"القائمة مع المؤشر"
+			"Action_Pointer"		"المؤشر"
+			"Action_Click"		"نقر"
+			"Action_RightClick"		"نقر بالزر الأيمن"
+		}
+		"brazilian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Navegar pela janela do Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Cima"
+			"Action_Down"		"Baixo"
+			"Action_Left"		"Esquerda"
+			"Action_Right"		"Direita"
+			"Action_Select"		"Selecionar"
+			"Action_Back"		"Voltar"
+			"Action_Previous"		"Anterior"
+			"Action_Next"		"Próximo"
+			"Action_Scroll"		"Rolar"
+			"Set_Pointer"		"Menu com ponteiro"
+			"Action_Pointer"		"Ponteiro"
+			"Action_Click"		"Clicar"
+			"Action_RightClick"		"Clique direito"
+		}
+		"bulgarian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Придвижване в прозореца на Porthole"
+			"Set_Menu"		"Меню"
+			"Action_Up"		"Нагоре"
+			"Action_Down"		"Надолу"
+			"Action_Left"		"Наляво"
+			"Action_Right"		"Надясно"
+			"Action_Select"		"Избор"
+			"Action_Back"		"Назад"
+			"Action_Previous"		"Предишен"
+			"Action_Next"		"Следващ"
+			"Action_Scroll"		"Превъртане"
+			"Set_Pointer"		"Меню с показалец"
+			"Action_Pointer"		"Показалец"
+			"Action_Click"		"Щракване"
+			"Action_RightClick"		"Десен бутон"
+		}
+		"czech"
+		{
+			"title"		"Switch Pro"
+			"description"		"Pohyb v okně Porthole"
+			"Set_Menu"		"Nabídka"
+			"Action_Up"		"Nahoru"
+			"Action_Down"		"Dolů"
+			"Action_Left"		"Doleva"
+			"Action_Right"		"Doprava"
+			"Action_Select"		"Vybrat"
+			"Action_Back"		"Zpět"
+			"Action_Previous"		"Předchozí"
+			"Action_Next"		"Další"
+			"Action_Scroll"		"Posunout"
+			"Set_Pointer"		"Nabídka s ukazatelem"
+			"Action_Pointer"		"Ukazatel"
+			"Action_Click"		"Kliknutí"
+			"Action_RightClick"		"Pravé tlačítko"
+		}
+		"danish"
+		{
+			"title"		"Switch Pro"
+			"description"		"Bevæg dig rundt i Portholes vindue"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Op"
+			"Action_Down"		"Ned"
+			"Action_Left"		"Venstre"
+			"Action_Right"		"Højre"
+			"Action_Select"		"Vælg"
+			"Action_Back"		"Tilbage"
+			"Action_Previous"		"Forrige"
+			"Action_Next"		"Næste"
+			"Action_Scroll"		"Rul"
+			"Set_Pointer"		"Menu med markør"
+			"Action_Pointer"		"Markør"
+			"Action_Click"		"Klik"
+			"Action_RightClick"		"Højreklik"
+		}
+		"dutch"
+		{
+			"title"		"Switch Pro"
+			"description"		"Door het venster van Porthole bewegen"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Omhoog"
+			"Action_Down"		"Omlaag"
+			"Action_Left"		"Links"
+			"Action_Right"		"Rechts"
+			"Action_Select"		"Selecteren"
+			"Action_Back"		"Terug"
+			"Action_Previous"		"Vorige"
+			"Action_Next"		"Volgende"
+			"Action_Scroll"		"Scrollen"
+			"Set_Pointer"		"Menu met aanwijzer"
+			"Action_Pointer"		"Aanwijzer"
+			"Action_Click"		"Klikken"
+			"Action_RightClick"		"Rechtsklikken"
+		}
+		"finnish"
+		{
+			"title"		"Switch Pro"
+			"description"		"Liikkuminen Porthole-ikkunassa"
+			"Set_Menu"		"Valikko"
+			"Action_Up"		"Ylös"
+			"Action_Down"		"Alas"
+			"Action_Left"		"Vasemmalle"
+			"Action_Right"		"Oikealle"
+			"Action_Select"		"Valitse"
+			"Action_Back"		"Takaisin"
+			"Action_Previous"		"Edellinen"
+			"Action_Next"		"Seuraava"
+			"Action_Scroll"		"Vieritä"
+			"Set_Pointer"		"Valikko osoittimella"
+			"Action_Pointer"		"Osoitin"
+			"Action_Click"		"Napsautus"
+			"Action_RightClick"		"Oikea napsautus"
+		}
+		"french"
+		{
+			"title"		"Switch Pro"
+			"description"		"Se déplacer dans la fenêtre de Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Haut"
+			"Action_Down"		"Bas"
+			"Action_Left"		"Gauche"
+			"Action_Right"		"Droite"
+			"Action_Select"		"Sélectionner"
+			"Action_Back"		"Retour"
+			"Action_Previous"		"Précédent"
+			"Action_Next"		"Suivant"
+			"Action_Scroll"		"Défiler"
+			"Set_Pointer"		"Menu avec pointeur"
+			"Action_Pointer"		"Pointeur"
+			"Action_Click"		"Clic"
+			"Action_RightClick"		"Clic droit"
+		}
+		"german"
+		{
+			"title"		"Switch Pro"
+			"description"		"Im Porthole-Fenster bewegen"
+			"Set_Menu"		"Menü"
+			"Action_Up"		"Hoch"
+			"Action_Down"		"Runter"
+			"Action_Left"		"Links"
+			"Action_Right"		"Rechts"
+			"Action_Select"		"Auswählen"
+			"Action_Back"		"Zurück"
+			"Action_Previous"		"Vorheriges"
+			"Action_Next"		"Nächstes"
+			"Action_Scroll"		"Scrollen"
+			"Set_Pointer"		"Menü mit Zeiger"
+			"Action_Pointer"		"Zeiger"
+			"Action_Click"		"Klick"
+			"Action_RightClick"		"Rechtsklick"
+		}
+		"greek"
+		{
+			"title"		"Switch Pro"
+			"description"		"Πλοήγηση στο παράθυρο του Porthole"
+			"Set_Menu"		"Μενού"
+			"Action_Up"		"Πάνω"
+			"Action_Down"		"Κάτω"
+			"Action_Left"		"Αριστερά"
+			"Action_Right"		"Δεξιά"
+			"Action_Select"		"Επιλογή"
+			"Action_Back"		"Πίσω"
+			"Action_Previous"		"Προηγούμενο"
+			"Action_Next"		"Επόμενο"
+			"Action_Scroll"		"Κύλιση"
+			"Set_Pointer"		"Μενού με δείκτη"
+			"Action_Pointer"		"Δείκτης"
+			"Action_Click"		"Κλικ"
+			"Action_RightClick"		"Δεξί κλικ"
+		}
+		"hungarian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Mozgás a Porthole ablakában"
+			"Set_Menu"		"Menü"
+			"Action_Up"		"Fel"
+			"Action_Down"		"Le"
+			"Action_Left"		"Balra"
+			"Action_Right"		"Jobbra"
+			"Action_Select"		"Kiválasztás"
+			"Action_Back"		"Vissza"
+			"Action_Previous"		"Előző"
+			"Action_Next"		"Következő"
+			"Action_Scroll"		"Görgetés"
+			"Set_Pointer"		"Menü mutatóval"
+			"Action_Pointer"		"Mutató"
+			"Action_Click"		"Kattintás"
+			"Action_RightClick"		"Jobb kattintás"
+		}
+		"indonesian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Bergerak di jendela Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Atas"
+			"Action_Down"		"Bawah"
+			"Action_Left"		"Kiri"
+			"Action_Right"		"Kanan"
+			"Action_Select"		"Pilih"
+			"Action_Back"		"Kembali"
+			"Action_Previous"		"Sebelumnya"
+			"Action_Next"		"Berikutnya"
+			"Action_Scroll"		"Gulir"
+			"Set_Pointer"		"Menu dengan penunjuk"
+			"Action_Pointer"		"Penunjuk"
+			"Action_Click"		"Klik"
+			"Action_RightClick"		"Klik kanan"
+		}
+		"italian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Muoversi nella finestra di Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Su"
+			"Action_Down"		"Giù"
+			"Action_Left"		"Sinistra"
+			"Action_Right"		"Destra"
+			"Action_Select"		"Seleziona"
+			"Action_Back"		"Indietro"
+			"Action_Previous"		"Precedente"
+			"Action_Next"		"Successivo"
+			"Action_Scroll"		"Scorri"
+			"Set_Pointer"		"Menu con puntatore"
+			"Action_Pointer"		"Puntatore"
+			"Action_Click"		"Clic"
+			"Action_RightClick"		"Clic destro"
+		}
+		"japanese"
+		{
+			"title"		"Switch Pro"
+			"description"		"Porthole のウィンドウ内の移動"
+			"Set_Menu"		"メニュー"
+			"Action_Up"		"上"
+			"Action_Down"		"下"
+			"Action_Left"		"左"
+			"Action_Right"		"右"
+			"Action_Select"		"決定"
+			"Action_Back"		"戻る"
+			"Action_Previous"		"前へ"
+			"Action_Next"		"次へ"
+			"Action_Scroll"		"スクロール"
+			"Set_Pointer"		"ポインター付きメニュー"
+			"Action_Pointer"		"ポインター"
+			"Action_Click"		"クリック"
+			"Action_RightClick"		"右クリック"
+		}
+		"koreana"
+		{
+			"title"		"Switch Pro"
+			"description"		"Porthole 창 안에서 이동"
+			"Set_Menu"		"메뉴"
+			"Action_Up"		"위"
+			"Action_Down"		"아래"
+			"Action_Left"		"왼쪽"
+			"Action_Right"		"오른쪽"
+			"Action_Select"		"선택"
+			"Action_Back"		"뒤로"
+			"Action_Previous"		"이전"
+			"Action_Next"		"다음"
+			"Action_Scroll"		"스크롤"
+			"Set_Pointer"		"포인터 메뉴"
+			"Action_Pointer"		"포인터"
+			"Action_Click"		"클릭"
+			"Action_RightClick"		"오른쪽 클릭"
+		}
+		"latam"
+		{
+			"title"		"Switch Pro"
+			"description"		"Moverse por la ventana de Porthole"
+			"Set_Menu"		"Menú"
+			"Action_Up"		"Arriba"
+			"Action_Down"		"Abajo"
+			"Action_Left"		"Izquierda"
+			"Action_Right"		"Derecha"
+			"Action_Select"		"Seleccionar"
+			"Action_Back"		"Atrás"
+			"Action_Previous"		"Anterior"
+			"Action_Next"		"Siguiente"
+			"Action_Scroll"		"Desplazar"
+			"Set_Pointer"		"Menú con puntero"
+			"Action_Pointer"		"Puntero"
+			"Action_Click"		"Clic"
+			"Action_RightClick"		"Clic derecho"
+		}
+		"norwegian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Bevege seg rundt i Porthole-vinduet"
+			"Set_Menu"		"Meny"
+			"Action_Up"		"Opp"
+			"Action_Down"		"Ned"
+			"Action_Left"		"Venstre"
+			"Action_Right"		"Høyre"
+			"Action_Select"		"Velg"
+			"Action_Back"		"Tilbake"
+			"Action_Previous"		"Forrige"
+			"Action_Next"		"Neste"
+			"Action_Scroll"		"Rull"
+			"Set_Pointer"		"Meny med peker"
+			"Action_Pointer"		"Peker"
+			"Action_Click"		"Klikk"
+			"Action_RightClick"		"Høyreklikk"
+		}
+		"polish"
+		{
+			"title"		"Switch Pro"
+			"description"		"Poruszanie się po oknie Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"W górę"
+			"Action_Down"		"W dół"
+			"Action_Left"		"W lewo"
+			"Action_Right"		"W prawo"
+			"Action_Select"		"Wybierz"
+			"Action_Back"		"Wstecz"
+			"Action_Previous"		"Poprzedni"
+			"Action_Next"		"Następny"
+			"Action_Scroll"		"Przewiń"
+			"Set_Pointer"		"Menu ze wskaźnikiem"
+			"Action_Pointer"		"Wskaźnik"
+			"Action_Click"		"Kliknięcie"
+			"Action_RightClick"		"Prawy przycisk"
+		}
+		"portuguese"
+		{
+			"title"		"Switch Pro"
+			"description"		"Navegar na janela do Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Cima"
+			"Action_Down"		"Baixo"
+			"Action_Left"		"Esquerda"
+			"Action_Right"		"Direita"
+			"Action_Select"		"Selecionar"
+			"Action_Back"		"Voltar"
+			"Action_Previous"		"Anterior"
+			"Action_Next"		"Seguinte"
+			"Action_Scroll"		"Deslocar"
+			"Set_Pointer"		"Menu com ponteiro"
+			"Action_Pointer"		"Ponteiro"
+			"Action_Click"		"Clicar"
+			"Action_RightClick"		"Clique direito"
+		}
+		"romanian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Deplasare în fereastra Porthole"
+			"Set_Menu"		"Meniu"
+			"Action_Up"		"Sus"
+			"Action_Down"		"Jos"
+			"Action_Left"		"Stânga"
+			"Action_Right"		"Dreapta"
+			"Action_Select"		"Selectează"
+			"Action_Back"		"Înapoi"
+			"Action_Previous"		"Anterior"
+			"Action_Next"		"Următor"
+			"Action_Scroll"		"Derulează"
+			"Set_Pointer"		"Meniu cu indicator"
+			"Action_Pointer"		"Indicator"
+			"Action_Click"		"Clic"
+			"Action_RightClick"		"Clic dreapta"
+		}
+		"russian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Перемещение по окну Porthole"
+			"Set_Menu"		"Меню"
+			"Action_Up"		"Вверх"
+			"Action_Down"		"Вниз"
+			"Action_Left"		"Влево"
+			"Action_Right"		"Вправо"
+			"Action_Select"		"Выбрать"
+			"Action_Back"		"Назад"
+			"Action_Previous"		"Предыдущий"
+			"Action_Next"		"Следующий"
+			"Action_Scroll"		"Прокрутка"
+			"Set_Pointer"		"Меню с указателем"
+			"Action_Pointer"		"Указатель"
+			"Action_Click"		"Щелчок"
+			"Action_RightClick"		"Правый щелчок"
+		}
+		"schinese"
+		{
+			"title"		"Switch Pro"
+			"description"		"在 Porthole 窗口中移动"
+			"Set_Menu"		"菜单"
+			"Action_Up"		"上"
+			"Action_Down"		"下"
+			"Action_Left"		"左"
+			"Action_Right"		"右"
+			"Action_Select"		"选择"
+			"Action_Back"		"返回"
+			"Action_Previous"		"上一个"
+			"Action_Next"		"下一个"
+			"Action_Scroll"		"滚动"
+			"Set_Pointer"		"带指针的菜单"
+			"Action_Pointer"		"指针"
+			"Action_Click"		"点击"
+			"Action_RightClick"		"右键点击"
+		}
+		"spanish"
+		{
+			"title"		"Switch Pro"
+			"description"		"Moverse por la ventana de Porthole"
+			"Set_Menu"		"Menú"
+			"Action_Up"		"Arriba"
+			"Action_Down"		"Abajo"
+			"Action_Left"		"Izquierda"
+			"Action_Right"		"Derecha"
+			"Action_Select"		"Seleccionar"
+			"Action_Back"		"Atrás"
+			"Action_Previous"		"Anterior"
+			"Action_Next"		"Siguiente"
+			"Action_Scroll"		"Desplazar"
+			"Set_Pointer"		"Menú con puntero"
+			"Action_Pointer"		"Puntero"
+			"Action_Click"		"Clic"
+			"Action_RightClick"		"Clic derecho"
+		}
+		"swedish"
+		{
+			"title"		"Switch Pro"
+			"description"		"Röra sig i Portholes fönster"
+			"Set_Menu"		"Meny"
+			"Action_Up"		"Upp"
+			"Action_Down"		"Ned"
+			"Action_Left"		"Vänster"
+			"Action_Right"		"Höger"
+			"Action_Select"		"Välj"
+			"Action_Back"		"Tillbaka"
+			"Action_Previous"		"Föregående"
+			"Action_Next"		"Nästa"
+			"Action_Scroll"		"Rulla"
+			"Set_Pointer"		"Meny med pekare"
+			"Action_Pointer"		"Pekare"
+			"Action_Click"		"Klick"
+			"Action_RightClick"		"Högerklick"
+		}
+		"tchinese"
+		{
+			"title"		"Switch Pro"
+			"description"		"在 Porthole 視窗中移動"
+			"Set_Menu"		"選單"
+			"Action_Up"		"上"
+			"Action_Down"		"下"
+			"Action_Left"		"左"
+			"Action_Right"		"右"
+			"Action_Select"		"選擇"
+			"Action_Back"		"返回"
+			"Action_Previous"		"上一個"
+			"Action_Next"		"下一個"
+			"Action_Scroll"		"捲動"
+			"Set_Pointer"		"含指標的選單"
+			"Action_Pointer"		"指標"
+			"Action_Click"		"點擊"
+			"Action_RightClick"		"右鍵點擊"
+		}
+		"thai"
+		{
+			"title"		"Switch Pro"
+			"description"		"การเคลื่อนที่ในหน้าต่าง Porthole"
+			"Set_Menu"		"เมนู"
+			"Action_Up"		"ขึ้น"
+			"Action_Down"		"ลง"
+			"Action_Left"		"ซ้าย"
+			"Action_Right"		"ขวา"
+			"Action_Select"		"เลือก"
+			"Action_Back"		"ย้อนกลับ"
+			"Action_Previous"		"ก่อนหน้า"
+			"Action_Next"		"ถัดไป"
+			"Action_Scroll"		"เลื่อน"
+			"Set_Pointer"		"เมนูพร้อมตัวชี้"
+			"Action_Pointer"		"ตัวชี้"
+			"Action_Click"		"คลิก"
+			"Action_RightClick"		"คลิกขวา"
+		}
+		"turkish"
+		{
+			"title"		"Switch Pro"
+			"description"		"Porthole penceresinde gezinme"
+			"Set_Menu"		"Menü"
+			"Action_Up"		"Yukarı"
+			"Action_Down"		"Aşağı"
+			"Action_Left"		"Sol"
+			"Action_Right"		"Sağ"
+			"Action_Select"		"Seç"
+			"Action_Back"		"Geri"
+			"Action_Previous"		"Önceki"
+			"Action_Next"		"Sonraki"
+			"Action_Scroll"		"Kaydır"
+			"Set_Pointer"		"İşaretçili menü"
+			"Action_Pointer"		"İşaretçi"
+			"Action_Click"		"Tıklama"
+			"Action_RightClick"		"Sağ tıklama"
+		}
+		"ukrainian"
+		{
+			"title"		"Switch Pro"
+			"description"		"Переміщення вікном Porthole"
+			"Set_Menu"		"Меню"
+			"Action_Up"		"Угору"
+			"Action_Down"		"Униз"
+			"Action_Left"		"Ліворуч"
+			"Action_Right"		"Праворуч"
+			"Action_Select"		"Вибрати"
+			"Action_Back"		"Назад"
+			"Action_Previous"		"Попередній"
+			"Action_Next"		"Наступний"
+			"Action_Scroll"		"Прокрутка"
+			"Set_Pointer"		"Меню з вказівником"
+			"Action_Pointer"		"Вказівник"
+			"Action_Click"		"Клацання"
+			"Action_RightClick"		"Клацання правою кнопкою"
+		}
+		"vietnamese"
+		{
+			"title"		"Switch Pro"
+			"description"		"Di chuyển trong cửa sổ Porthole"
+			"Set_Menu"		"Menu"
+			"Action_Up"		"Lên"
+			"Action_Down"		"Xuống"
+			"Action_Left"		"Trái"
+			"Action_Right"		"Phải"
+			"Action_Select"		"Chọn"
+			"Action_Back"		"Quay lại"
+			"Action_Previous"		"Trước"
+			"Action_Next"		"Tiếp"
+			"Action_Scroll"		"Cuộn"
+			"Set_Pointer"		"Menu có con trỏ"
+			"Action_Pointer"		"Con trỏ"
+			"Action_Click"		"Nhấp"
+			"Action_RightClick"		"Nhấp chuột phải"
+		}
+	}
+	"group"
+	{
+		"id"		"0"
+		"mode"		"four_buttons"
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu select"
+						}
+					}
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu back"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"1"
+		"mode"		"dpad"
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_up"
+						}
+					}
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_down"
+						}
+					}
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_right"
+						}
+					}
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_left"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"2"
+		"mode"		"dpad"
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_up"
+						}
+					}
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_down"
+						}
+					}
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_right"
+						}
+					}
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu nav_left"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"3"
+		"mode"		"joystick_move"
+		"inputs"
+		{
+		}
+		"gameactions"
+		{
+			"menu"		"scroll"
+		}
+	}
+	"group"
+	{
+		"id"		"4"
+		"mode"		"switches"
+		"inputs"
+		{
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu previous"
+						}
+					}
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action menu next"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"5"
+		"mode"		"four_buttons"
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer select"
+						}
+					}
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer back"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"6"
+		"mode"		"dpad"
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_up"
+						}
+					}
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_down"
+						}
+					}
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_right"
+						}
+					}
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_left"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"7"
+		"mode"		"dpad"
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_up"
+						}
+					}
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_down"
+						}
+					}
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_right"
+						}
+					}
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer nav_left"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"8"
+		"mode"		"joystick_move"
+		"inputs"
+		{
+		}
+		"gameactions"
+		{
+			"pointer"		"scroll"
+		}
+	}
+	"group"
+	{
+		"id"		"9"
+		"mode"		"switches"
+		"inputs"
+		{
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer previous"
+						}
+					}
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action pointer next"
+						}
+					}
+				}
+			}
+		}
+	}
+	"preset"
+	{
+		"id"		"0"
+		"name"		"menu"
+		"group_source_bindings"
+		{
+			"0"		"button_diamond active"
+			"1"		"dpad active"
+			"2"		"joystick active"
+			"3"		"right_joystick active"
+			"4"		"switch active"
+		}
+	}
+	"preset"
+	{
+		"id"		"1"
+		"name"		"pointer"
+		"group_source_bindings"
+		{
+			"5"		"button_diamond active"
+			"6"		"dpad active"
+			"7"		"joystick active"
+			"8"		"right_joystick active"
+			"9"		"switch active"
+		}
+	}
+	"settings"
+	{
+	}
+}

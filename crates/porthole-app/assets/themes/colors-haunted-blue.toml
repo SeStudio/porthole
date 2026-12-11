@@ -1,0 +1,21 @@
+# Haunted Blue: the Haunt background's own colours, a cold spectral cyan over blue-black.
+name = "Haunted Blue"
+
+[colors]
+background = "#0B0E12"
+text = "#E6EAEE"
+primary = "#25929F"
+success = "#43B86A"
+warning = "#D9A64E"
+danger = "#DE5A5E"
+panel = "#151A20"
+muted = "#A9B3BC"
+name = "#9ED8E1"
+support = "#E76388"
+support_strong = "#EE7CA1"
+icon = "#D5DCE3"
+overlay = "#FFFFFF"
+scrim = "#000000"
+danger_surface = "#7F3338"
+warning_surface = "#52431B"
+banner = "#3C79C299"

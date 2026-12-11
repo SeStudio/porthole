@@ -1,0 +1,24 @@
+[submodule "SeStudio/window_clipboard"]
+	path = vendor/window_clipboard
+	url = https://github.com/SeStudio/window_clipboard.git
+	branch = porthole
+[submodule "SeStudio/cryoglyph"]
+	path = vendor/cryoglyph
+	url = https://github.com/SeStudio/cryoglyph.git
+	branch = porthole
+[submodule "SeStudio/fontdb"]
+	path = vendor/fontdb
+	url = https://github.com/SeStudio/fontdb.git
+	branch = porthole
+[submodule "SeStudio/iced"]
+	path = vendor/iced
+	url = https://github.com/SeStudio/iced.git
+	branch = porthole
+[submodule "SeStudio/steamworks-rs"]
+	path = vendor/steamworks-rs
+	url = https://github.com/SeStudio/steamworks-rs.git
+	branch = porthole
+[submodule "SeStudio/wgpu"]
+	path = vendor/wgpu
+	url = https://github.com/SeStudio/wgpu.git
+	branch = porthole

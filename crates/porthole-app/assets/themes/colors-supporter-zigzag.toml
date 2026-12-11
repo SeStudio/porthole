@@ -1,0 +1,18 @@
+name = "Zigzag"
+
+[colors]
+background = "#1B2B40"
+panel = "#17263B"
+text = "#FAF6EC"
+muted = "#CBD2DA"
+primary = "#7B520E"
+name = "#F7DA94"
+icon = "#F1EAD6"
+support = "#EDC76D"
+support_strong = "#FFEDA7"
+warning = "#F9D78A"
+success = "#A6C9A1"
+danger = "#A04751"
+warning_surface = "#503A20"
+danger_surface = "#492731"
+banner = "#F7CF7165"

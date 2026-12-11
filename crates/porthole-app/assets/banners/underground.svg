@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 240">
+  <defs>
+    <rect id="window" width="29" height="16" rx="3" fill="#0a101a" stroke="#6798b0" stroke-width="1.6"/>
+    <path id="belt" d="M3 42h254"/>
+    <g id="car">
+      <path d="M1 56V19Q2 5 19 5h222q17 0 18 14v37z" fill="#131623" stroke="#475169" stroke-width="2"/>
+      <path d="M12 9h234" stroke="#93c6d3" stroke-width="2"/>
+      <use xlink:href="#window" x="10" y="17"/><use xlink:href="#window" x="45" y="17"/>
+      <use xlink:href="#window" x="114" y="17"/><use xlink:href="#window" x="149" y="17"/>
+      <use xlink:href="#window" x="219" y="17"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#belt" stroke="#f770ac" stroke-width="15.6" opacity="0.07"/>
+    <use xlink:href="#belt" stroke="#f770ac" stroke-width="7.02" opacity="0.18"/>
+    <use xlink:href="#belt" stroke="#f770ac" stroke-width="2.6" opacity="1"/>
+  </g>
+      <path d="M82 54V15h24v39m-12-39v39m93 0V15h24v39m-12-39v39" fill="#131623" stroke="#718095" stroke-width="1.6"/>
+    </g>
+  </defs>
+  <rect width="1200" height="240" fill="#090d16"/>
+  <g transform="translate(-105 88)"><use xlink:href="#car" x="0"/><use xlink:href="#car" x="268"/><use xlink:href="#car" x="536"/><use xlink:href="#car" x="804"/><use xlink:href="#car" x="1072"/></g>
+  <path d="M0 150h1200" stroke="#514866" stroke-width="2"/>
+</svg>

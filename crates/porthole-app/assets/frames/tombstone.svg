@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9CDD4"/>
+      <stop offset="1" stop-color="#767B84"/>
+    </linearGradient>
+    <mask id="b">
+      <rect width="64" height="64" fill="#fff"/>
+      <path d="M14.4 56 L14.4 38.4 A17.6 17.6 0 0 1 49.6 38.4 L49.6 56 Z" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#b)">
+    <path d="M9 64 L9 24 A23 23 0 0 1 55 24 L55 64 Z" fill="url(#a)" stroke="#2A2D32" stroke-width="2"/>
+    <path d="M11.5 44 L13 49 L11.8 54" fill="none" stroke="#3B3F45" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M49 12 L51.5 16" fill="none" stroke="#3B3F45" stroke-width="0.9" stroke-linecap="round"/>
+    <circle cx="16" cy="18" r="0.8" fill="#3B3F45"/>
+    <path d="M32 6 L32 16 M28 9.5 L36 9.5" fill="none" stroke="#3B3F45" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <path d="M14.4 56 L14.4 38.4 A17.6 17.6 0 0 1 49.6 38.4 L49.6 56" fill="none" stroke="#2A2D32" stroke-width="1.6"/>
+  <g fill="none" stroke="#4F8A3A" stroke-width="1.6" stroke-linecap="round">
+    <path d="M10 64 C 10.5 60.5, 11.5 59, 13 58"/>
+    <path d="M15 64 C 14.5 61.5, 15 60, 16.5 59"/>
+    <path d="M54 64 C 53.5 60.5, 52.5 59, 51 58"/>
+    <path d="M49 64 C 49.5 61.5, 49 60, 47.5 59"/>
+  </g>
+</svg>

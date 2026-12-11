@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240"><defs>
+  <pattern id="twill" width="64" height="32" patternUnits="userSpaceOnUse" patternTransform="scale(1.42)"><path d="m0-16 32 32 32-32m-64 16 32 32L64 0m-64 16 32 32 32-32" fill="none" stroke="#d8b87b" stroke-width="7"/></pattern>
+  <linearGradient id="shade"><stop stop-color="#100f10" stop-opacity=".78"/><stop offset=".38" stop-color="#100f10" stop-opacity=".3"/><stop offset=".72" stop-color="#100f10" stop-opacity=".73"/><stop offset="1" stop-color="#100f10" stop-opacity=".45"/></linearGradient></defs>
+  <rect width="1200" height="240" fill="#2e2722"/><rect width="1200" height="240" fill="url(#twill)" opacity=".80"/><rect width="1200" height="240" fill="url(#shade)"/></svg>

@@ -1,0 +1,17 @@
+name = "Lampwick"
+
+[colors]
+background = "#1C1921"
+text = "#F5E9D7"
+primary = "#A04D46"
+success = "#96CAB0"
+warning = "#ECC27B"
+danger = "#FF969B"
+panel = "#332D34"
+muted = "#C6B9B3"
+name = "#F9C994"
+support = "#C9A5BE"
+support_strong = "#F4C4A4"
+icon = "#EAD8C9"
+danger_surface = "#472630"
+warning_surface = "#413326"

@@ -1,0 +1,88 @@
+[package]
+name = "porthole-app"
+default-run = "porthole"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "porthole"
+path = "src/main.rs"
+
+[features]
+default = ["gui", "addons"]
+steam-edition = ["porthole-steam/steam-edition"]
+gui = ["dep:iced", "dep:directories", "dep:serde", "dep:toml", "dep:open", "dep:png", "dep:image", "dep:libc", "dep:if-addrs", "dep:wgpu", "dep:iced_wgpu", "dep:iced_winit", "dep:pollster", "dep:windows", "dep:porthole-report", "porthole-report/dialogs", "porthole-report/https", "dep:getrandom", "dep:resvg", "dep:ureq", "dep:ring", "dep:block2", "dep:objc2-foundation", "dep:objc2-app-kit", "tray"]
+addons = ["gui", "dep:mlua", "dep:getrandom", "dep:zip", "dep:rfd", "dep:ureq", "dep:ring", "dep:libloading", "dep:zbus"]
+tray = ["dep:ksni", "dep:tray-icon", "dep:windows-sys"]
+server = ["dep:directories", "dep:libc", "dep:windows-sys", "dep:serde", "dep:toml", "dep:porthole-report"]
+
+[dependencies]
+tempfile = "3"
+porthole-core = { path = "../porthole-core" }
+porthole-steam = { path = "../porthole-steam" }
+porthole-sidecar = { path = "../porthole-sidecar" }
+bytes = { workspace = true }
+porthole-report = { path = "../porthole-report", optional = true, default-features = false }
+clap = { version = "4", features = ["derive", "env"] }
+serde_json = "1"
+getrandom = { version = "0.2", optional = true }
+zip = { version = "0.6", default-features = false, features = ["deflate"], optional = true }
+rfd = { version = "0.15", optional = true }
+ureq = { version = "2", features = ["native-certs"], optional = true }
+ring = { version = "0.17", optional = true }
+libloading = { version = "0.8", optional = true }
+tokio = { workspace = true, features = ["full"] }
+iced = { version = "0.14", features = ["tokio", "image", "svg", "advanced"], optional = true }
+directories = { version = "6", optional = true }
+serde = { version = "1", features = ["derive"], optional = true }
+toml = { version = "0.9", optional = true }
+mlua = { version = "0.11", features = ["luau"], optional = true }
+open = { version = "5", optional = true }
+png = { version = "0.17", optional = true }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"], optional = true }
+resvg = { version = "0.45", optional = true }
+libc = { version = "0.2", optional = true }
+if-addrs = { version = "0.15.0", optional = true }
+wgpu = { version = "27", optional = true }
+iced_wgpu = { version = "0.14", optional = true }
+iced_winit = { version = "0.14", optional = true }
+pollster = { version = "0.4", optional = true }
+
+[target.'cfg(all(target_os = "linux", target_arch = "aarch64"))'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+ksni = { version = "0.3", optional = true }
+zbus = { version = "5", optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = { version = "0.6", optional = true }
+objc2-foundation = { version = "0.3", optional = true, default-features = false, features = ["std", "block2", "NSNotification", "NSOperation", "NSString"] }
+objc2-app-kit = { version = "0.3", optional = true, default-features = false, features = ["std", "NSApplication"] }
+
+[target.'cfg(windows)'.dependencies]
+tray-icon = { version = "0.24", optional = true }
+windows = { version = "0.58", optional = true, default-features = false, features = ["Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common"] }
+windows-sys = { version = "0.59", optional = true, features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_System_Threading",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Kernel",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Registry",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_Networking_WinSock",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Shell",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_Input_XboxController",
+] }
+
+[build-dependencies]
+serde_json = "1"
+winresource = "0.1.31"

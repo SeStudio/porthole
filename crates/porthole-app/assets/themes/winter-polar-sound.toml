@@ -1,0 +1,9 @@
+name = "Midnight Fjord"
+
+[background]
+image = "winter-polar-sound.svg"
+dim = "#0c12201a"
+panel_blur = 0
+
+[panels]
+opacity = 0.55

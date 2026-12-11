@@ -1,0 +1,21 @@
+# Ghostly Grey: neutral grey panels with pumpkin buttons, no blue but the names.
+name = "Ghostly Grey"
+
+[colors]
+background = "#111111"
+text = "#ECE7E1"
+primary = "#E8692F"
+success = "#4DBE6E"
+warning = "#E8A33D"
+danger = "#E2346A"
+panel = "#232323"
+muted = "#ABA49C"
+name = "#8DAEEB"
+support = "#E76388"
+support_strong = "#EE7CA1"
+icon = "#DAD5CF"
+overlay = "#FFFFFF"
+scrim = "#000000"
+danger_surface = "#7A1F3A"
+warning_surface = "#5A3E16"
+banner = "#9A9A9AE6"

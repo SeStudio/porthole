@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="sunset" gradientUnits="userSpaceOnUse" x1="0" y1="68" x2="9" y2="171">
+      <stop stop-color="#FFDA86"/>
+      <stop offset=".43" stop-color="#FF9466"/>
+      <stop offset=".76" stop-color="#F35280"/>
+      <stop offset="1" stop-color="#C83B92"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#FF885E" stop-opacity=".38"/>
+      <stop offset=".38" stop-color="#ED5466" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#B22C78" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="disc"><circle cx="560" cy="120" r="52"/></clipPath>
+  </defs>
+  <rect width="1200" height="240" fill="#14111A" fill-opacity=".60"/>
+  <ellipse cx="560" cy="129" rx="197" ry="86" fill="url(#haze)"/>
+  <ellipse cx="560" cy="163" rx="364" ry="12" fill="url(#haze)" opacity=".63"/>
+  <path clip-path="url(#disc)" fill="url(#sunset)"
+        d="M508 68h104v55H508z M508 126h104v10H508z M508 141h104v8H508z M508 155h104v6H508z M508 168h104v4H508z"/>
+</svg>

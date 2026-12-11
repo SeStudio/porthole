@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240">
+  <!-- Supporter banner "Weave": a dark strip with a fine gold lattice, dim enough that the
+       gold name and badge over it stay the brightest thing on the row. -->
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#231F15"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+    <pattern id="lattice" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 18 H36" stroke="#E0B45A" stroke-opacity="0.16" stroke-width="1.5"/>
+      <path d="M18 0 V36" stroke="#E0B45A" stroke-opacity="0.10" stroke-width="1.5"/>
+    </pattern>
+    <radialGradient id="light" cx="0.1" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#F0C86A" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F0C86A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadex" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1200" height="240" fill="#fff"/></mask>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5"/>
+      <feColorMatrix values="0 0 0 0 0.6  0 0 0 0 0.5  0 0 0 0 0.3  0 0 0 0.04 0"/>
+    </filter>
+  </defs>
+  <g mask="url(#fade)">
+    <rect width="1200" height="240" fill="url(#base)"/>
+    <rect width="1200" height="240" fill="url(#lattice)"/>
+    <rect width="1200" height="240" fill="url(#light)"/>
+    <rect width="1200" height="240" filter="url(#grain)"/>
+  </g>
+</svg>

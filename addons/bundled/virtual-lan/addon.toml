@@ -1,0 +1,111 @@
+name = "virtual-lan"
+title = "Virtual LAN"
+summary = "One network for the whole lobby: LAN-only games find each other, and anything a member hosts is reachable at a fixed address."
+version = "0.6.0"
+author = "SeStudio"
+api_version = 1
+entry = "main.luau"
+capabilities = ["ui", "identity", "roster", "net", "run_helper", "system", "sidecar"]
+natives = ["porthole_lan"]
+elevates = true
+# About 1.2 MB with 64 members; the rest is room for a big lobby.
+memory_mb = 16
+lobby_role = "optional"
+platforms = ["linux", "windows", "macos"]
+
+[settings.lan]
+default = "on"
+kind = "toggle"
+hidden = true
+
+# "auto": the service on Windows, a prompt elsewhere.
+[settings.admin]
+default = "service"
+kind = "choice"
+choices = ["auto", "service", "ask"]
+order = 0
+
+[settings.lan_discovery]
+default = "on"
+kind = "toggle"
+order = 1
+
+[settings.catch_announcements]
+default = "on"
+kind = "toggle"
+platforms = ["windows"]
+shown_when = "lan_discovery"
+order = 1
+
+[settings.private_network]
+default = "off"
+kind = "toggle"
+platforms = ["windows"]
+order = 1
+
+[settings.turn_off_filters]
+default = "on"
+kind = "toggle"
+platforms = ["windows"]
+order = 1
+
+[settings.auto_join]
+default = "on"
+kind = "toggle"
+order = 2
+
+[settings.mode]
+default = "auto"
+kind = "choice"
+choices = ["auto", "l2", "l3"]
+order = 3
+
+# 1064 fits one frame (14 + 37 bytes of headers) in one 1132-byte tunnel packet; up to 1500 on a clean link.
+[settings.mtu]
+default = "1064"
+kind = "number"
+min = 576
+max = 1500
+order = 4
+
+[settings.subnet]
+default = ""
+kind = "text"
+format = "subnet"
+order = 5
+
+[settings.firewall]
+default = "on"
+kind = "toggle"
+order = 6
+
+[settings.firewall_rules]
+kind = "rules"
+order = 7
+shown_when = "firewall"
+presets = [
+    { key = "sharing", rules = [
+        "block tcp 445 smb", "block any 137-139 netbios", "block any 111 rpcbind", "block any 2049 nfs",
+        "block tcp 548 afp", "block tcp 873 rsync", "block tcp 21 ftp", "block udp 69 tftp",
+        "block any 631 ipp", "block tcp 515 lpd", "block tcp 9100 jetdirect",
+    ] },
+    { key = "remote", rules = [
+        "block any 3389 rdp", "block tcp 5900-5910 vnc", "block tcp 3283 ard", "block tcp 22 ssh", "block tcp 23 telnet",
+        "block tcp 5985-5986 winrm", "block tcp 47001 winrm_http", "block tcp 135 msrpc",
+    ] },
+    { key = "names", rules = [
+        "block any 5355 llmnr", "block udp 137 nbns",
+    ] },
+    { key = "services", rules = [
+        "block tcp 1433 mssql", "block udp 1434 mssql_browser", "block tcp 3306 mysql", "block tcp 5432 postgres",
+        "block tcp 6379 redis", "block any 11211 memcached", "block tcp 9200-9300 elasticsearch",
+        "block tcp 5984 couchdb", "block tcp 9042 cassandra",
+        "block tcp 2375-2376 docker", "block udp 161-162 snmp", "block tcp 2869 upnp", "block tcp 5357-5358 wsd",
+    ] },
+]
+
+[settings.firewall_allow_only]
+default = "off"
+kind = "toggle"
+order = 8
+shown_when = "firewall"

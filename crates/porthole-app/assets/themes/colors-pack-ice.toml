@@ -1,0 +1,17 @@
+name = "Pack Ice"
+
+[colors]
+background = "#101D29"
+text = "#EBF2EF"
+primary = "#34756F"
+success = "#A1D6AF"
+warning = "#E9C88C"
+danger = "#FA9798"
+panel = "#233741"
+muted = "#ACC3C4"
+name = "#ACE3D2"
+support = "#BEC1E2"
+support_strong = "#DBC9EE"
+icon = "#CFE2E1"
+danger_surface = "#402930"
+warning_surface = "#383528"

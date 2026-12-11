@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="1" stop-color="#0B0E12"/>
+    </linearGradient>
+    <radialGradient id="b" cx="0.46" cy="1.0" r="0.8">
+      <stop offset="0" stop-color="#25929F" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#25929F" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#25929F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c" x1="0.2" y1="0" x2="0.9" y2="0.8">
+      <stop offset="0" stop-color="#3A4450"/>
+      <stop offset="0.38" stop-color="#2C343E"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="240">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.6" stop-color="#5a5a5a"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="e" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="240">
+      <rect width="1200" height="240" fill="url(#d)"/>
+      <g transform="translate(468 30) scale(0.78) rotate(-5 100 150)">
+        <ellipse cx="68" cy="102" rx="9" ry="14"/>
+        <ellipse cx="132" cy="104" rx="10" ry="15"/>
+      </g>
+    </mask>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="g"><rect width="1200" height="240" fill="#fff"/></mask>
+    <filter id="h" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+  <g mask="url(#g)">
+    <rect width="1200" height="240" fill="url(#a)"/>
+    <rect width="1200" height="240" fill="url(#b)"/>
+    <g mask="url(#e)">
+      <g filter="url(#h)">
+        <path d="M 0 118 C 0 44 40 0 96 0 C 160 0 200 52 200 118 C 201 170 194 220 184 262 C 179 275 162 279 157 266 C 146 287 115 285 104 264 C 84 296 26 290 6 258 C -2 215 -1 165 0 118 Z" fill="url(#c)" transform="translate(468 30) scale(0.78) rotate(-5 100 150)"/>
+      </g>
+    </g>
+    <g transform="translate(468 30) scale(0.78) rotate(-5 100 150)">
+      <circle cx="64.5" cy="96.5" r="2" fill="#9ED8E1" opacity="0.9"/>
+    </g>
+    <circle cx="300" cy="46" r="1.6" fill="#9AA4AE" opacity="0.42"/>
+    <circle cx="760" cy="70" r="1.3" fill="#9AA4AE" opacity="0.34"/>
+  </g>
+</svg>

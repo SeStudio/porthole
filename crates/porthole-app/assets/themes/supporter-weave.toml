@@ -1,0 +1,9 @@
+name = "Weave"
+
+[background]
+image = "supporter-weave.svg"
+panel_blur = 8
+
+[panels]
+header = true
+opacity = 0.73

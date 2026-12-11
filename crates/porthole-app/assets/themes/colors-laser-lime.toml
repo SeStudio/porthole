@@ -1,0 +1,17 @@
+name = "Laser Lime"
+
+[colors]
+background = "#090E12"
+text = "#F1F6E9"
+primary = "#587023"
+success = "#87E8BC"
+warning = "#FFCE80"
+danger = "#FF8096"
+panel = "#12191A"
+muted = "#B8C4B8"
+name = "#D1FA7F"
+support = "#82B8FF"
+support_strong = "#8195FF"
+icon = "#D6E8BC"
+danger_surface = "#421F2B"
+warning_surface = "#393222"
